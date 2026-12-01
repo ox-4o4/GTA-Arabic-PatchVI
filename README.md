@@ -1,4 +1,4 @@
-```markdown
+
 <div align="center">
 
 # GTA VI – PS5 Arabic Patch
@@ -52,4 +52,3 @@
 هذا المشروع غير رسمي ولا يتبع Rockstar Games.
 
 جميع حقوق اللعبة محفوظة لأصحابها.
-```
